@@ -1,7 +1,7 @@
 # netlist
 
 netlist is a small operating system for 64-bit PCs, written from scratch in C.
-It has its own kernel, windows, text editor, C compiler and web browser. All of
+It has its own kernel, wm, text editor, C compiler and web browser. All of
 it is one file, about 350 KB.
 
 ![netlist running in QEMU](screenshot.png)
@@ -29,15 +29,12 @@ and so are your windows.
 
 ## Run
 
-You need gcc, make, sfdisk and QEMU. On Debian:
+You need gcc, make, sfdisk and QEMU.
 
-    sudo apt install gcc make fdisk qemu-system-x86 ovmf
 
-Then:
-
-    git clone https://github.com/odxnoj-sh/netlist
+'git clone https://github.com/odxnoj-sh/netlist
     cd netlist
-    make run
+    make run'
 
 Type `open help` to see what you can do. A right click on the desktop shows all
 programs. 64 MB of memory is enough.
@@ -51,16 +48,8 @@ Make an empty disk and start netlist with it:
     truncate -s 128M hd
     make run DISK=hd
 
-In netlist, `install` shows the disks and `install 1` puts it on the first one:
-
-    > install
-    1  128 MB  empty
-    > install 1
-    installed on disk 1
-
-It only installs on an empty disk. If it finds anything where it would write, it
-says no and changes nothing. Using `install 1` again on the same disk updates netlist and
-keeps your names.
+Then just type install in netlist.
+It will guide you.
 
 After that the disk starts on its own:
 
@@ -69,11 +58,10 @@ After that the disk starts on its own:
 
 ## What it can't do
 
-- It has only been tested in QEMU, never on a real computer.
 - Disks have to be NVMe. It doesn't see SATA or USB disks.
-- The keyboard and mouse have to be PS/2. USB ones don't work.
+- The keyboard and mouse have to be PS/2.
 - The network needs an Intel e1000 card and a cable. There is no wifi.
-- The browser has no https, no CSS and no JavaScript. It opens http and gopher
+- The browser has no https, no CSS and no JavaScript(its never gonna have JavaScript bcs i hate it). It opens http and gopher
   pages, and the search is wiby.me.
 - There is no sound.
 - There are no users or passwords. Every program can read every name.
