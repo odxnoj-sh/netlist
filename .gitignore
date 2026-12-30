@@ -1,0 +1,6 @@
+*.o
+*.bin
+BOOTX64.EFI
+header
+disk
+hd

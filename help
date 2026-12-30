@@ -1,0 +1,29 @@
+hello.c = text3     copy a text to a new name
+open hello.c        edit it
+cut text3           remove it
+run hello.c         compile and run C
+names  programs     what there is
+silk | grep "ram"   feed one into the next
+calc "10 / 4"  sort list  swap "a" "b" list
+wire x = y + 1      x follows y
+open mouse.x        see any number as a graph
+
+open web            search, right goes back
+fetch "example.com" get a page as text
+open draw           left draws, right rubs out
+install             put netlist on a disk
+
+console
+drag                select, again for more
+ctrl-c v            copy paste
+middle              run the line again
+up  tab             older lines, finish a name
+
+nib
+ctrl-z y  x c v     undo redo  cut copy paste
+ctrl-g r  t d       find run  tick double
+right               open or find
+
+right on desktop    all programs
+drag side corner    move, resize
+ctrl-n f w          next, full, close
